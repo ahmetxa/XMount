@@ -111,6 +111,26 @@ def get_commits_between(
     return result
 
 
+def extract_patch_names(contents: object, asset_name: str) -> list[str]:
+    """Extract patch names from either a legacy list[str] or Morphe patches-list.json."""
+    if isinstance(contents, list) and all(isinstance(patch, str) for patch in contents):
+        return contents
+
+    if isinstance(contents, dict) and isinstance(contents.get("patches"), list):
+        names: list[str] = []
+        for patch in contents["patches"]:
+            if not isinstance(patch, dict) or not isinstance(patch.get("name"), str):
+                raise ValueError(
+                    f"Release asset {asset_name} contains an invalid patch entry"
+                )
+            names.append(patch["name"])
+        return names
+
+    raise ValueError(
+        f"Release asset {asset_name} must contain a patch list or Morphe patches-list object"
+    )
+
+
 def get_release_asset_json(
     release: GithubRelease, asset_name: str
 ) -> list[str] | None:
@@ -127,10 +147,4 @@ def get_release_asset_json(
     )
     response.raise_for_status()
 
-    contents = response.json()
-    if not isinstance(contents, list) or not all(
-        isinstance(patch, str) for patch in contents
-    ):
-        raise ValueError(f"Release asset {asset_name} must contain a list of strings")
-
-    return contents
+    return extract_patch_names(response.json(), asset_name)

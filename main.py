@@ -3,6 +3,7 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 import re
+from typing import Any
 
 import github
 from build_piko import BUNDLE_NAME, PikoBuild, build_piko_patches
@@ -165,9 +166,9 @@ def format_new_patch_list(patches: list[str]) -> str:
     return f"New patches:\n{entries}"
 
 
-def write_patches_list(patches: list[str]) -> None:
+def write_patches_list(patches_list: dict[str, Any]) -> None:
     Path(PATCHES_LIST_ASSET).write_text(
-        json.dumps(patches, indent=2) + "\n",
+        json.dumps(patches_list, indent=2) + "\n",
         encoding="utf-8",
     )
 
@@ -229,7 +230,7 @@ def process(
 
     print(f"Using Piko x-lite@{piko_commit}")
     patches = get_xlite_patches("bins/morphe-cli.jar", patches_mpp)
-    write_patches_list(patches)
+    write_patches_list(piko_build.patches_list)
 
     previous_patches = (
         github.get_release_asset_json(previous_release, PATCHES_LIST_ASSET)

@@ -1,3 +1,4 @@
+import json
 import os
 import re
 import shutil
@@ -5,6 +6,7 @@ import subprocess
 import tempfile
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Any
 
 PIKO_REPO = os.environ.get("PIKO_REPO", "ahmetxa/piko")
 PIKO_REPOSITORY = f"https://github.com/{PIKO_REPO}.git"
@@ -20,6 +22,7 @@ BUNDLE_DESCRIPTION = "X patches based on Piko, with root mount support"
 class PikoBuild:
     commit: str
     supported_versions: frozenset[str]
+    patches_list: dict[str, Any]
 
 
 def get_supported_versions(constants: str) -> frozenset[str]:
@@ -149,8 +152,9 @@ def build_piko_patches(
         set_project_version(piko_directory, patch_version)
         set_bundle_identity(piko_directory)
 
+        gradlew = "gradlew.bat" if os.name == "nt" else "./gradlew"
         subprocess.run(
-            ["./gradlew", "clean", "buildAndroid"],
+            [gradlew, "clean", "buildAndroid", "generatePatchesList"],
             cwd=piko_directory,
             env=os.environ.copy(),
             check=True,
@@ -163,6 +167,21 @@ def build_piko_patches(
                 f"Piko did not produce the expected artifact {artifact.name}"
             )
 
+        patches_list_path = piko_directory / "patches-list.json"
+        if not patches_list_path.is_file():
+            raise FileNotFoundError(
+                f"Piko did not produce the expected {patches_list_path.name}"
+            )
+
+        patches_list = json.loads(patches_list_path.read_text(encoding="utf-8"))
+        if not isinstance(patches_list, dict) or not isinstance(
+            patches_list.get("patches"), list
+        ):
+            raise ValueError(
+                f"Piko produced an invalid {patches_list_path.name} payload"
+            )
+        patches_list["version"] = patch_version
+
         shutil.copy2(artifact, output_path)
 
         commit = subprocess.run(
@@ -173,4 +192,8 @@ def build_piko_patches(
             text=True,
         )
 
-    return PikoBuild(commit=commit.stdout.strip(), supported_versions=supported_versions)
+    return PikoBuild(
+        commit=commit.stdout.strip(),
+        supported_versions=supported_versions,
+        patches_list=patches_list,
+    )

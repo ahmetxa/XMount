@@ -94,7 +94,7 @@ jobs:
           TAG="${{ steps.release_version.outputs.new_version }}"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add patches-bundle.json CHANGELOG.md
+          git add patches-bundle.json patches-list.json CHANGELOG.md
           if git diff --cached --quiet; then
             echo "no release metadata changes"
             exit 0
