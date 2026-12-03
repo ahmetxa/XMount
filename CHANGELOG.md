@@ -1,3 +1,33 @@
+## [0.6.0](https://github.com/ahmetxa/XMount/compare/v0.5.0...v0.6.0) (2026-12-03)
+
+### 🐛 Bug Fixes
+* **Twitter - Instagram:** Recognize word boundaries in mixed-script settings searches ([7526295](https://github.com/ahmetxa/piko/commit/7526295d9592289cd6101f845093acf23558c629))
+* **Twitter - Instagram:** Remove the gap left by the hidden story like button ([ad266f0](https://github.com/ahmetxa/piko/commit/ad266f03c41446c7bda0db3595dbfdd8b9e14042))
+* **Twitter - Instagram:** Hide suggested accounts in notifications ([738e4c9](https://github.com/ahmetxa/piko/commit/738e4c9148ee4f4d14b98f4c2ce1fae1e4b38f1e))
+* **Twitter:** Append Piko Settings row instead of replacing Additional resources in NewX ([72c6555](https://github.com/ahmetxa/piko/commit/72c6555db7d37ff786248dac357669683f717d65))
+* **Twitter:** Open Piko Settings when tapped from NewX Settings Search ([5d4f053](https://github.com/ahmetxa/piko/commit/5d4f053ed6a811abad84ce97c81388fb076b6434))
+* **Twitter:** Unwrap timeline modules and use own media list in NewX profile photos gallery ([11e2eb8](https://github.com/ahmetxa/piko/commit/11e2eb80f82a73e72ca29a2dc6eb06d4a92ab189))
+* **Twitter:** Fail closed when a NewX drawer icon-mapper list lacks a proven anchor row ([178a5f6](https://github.com/ahmetxa/piko/commit/178a5f6f215560503ecef9d301153287f66c82f1))
+* **Twitter - Instagram:** Pair custom font allocations with their constructors ([4773967](https://github.com/ahmetxa/piko/commit/4773967d8bc05b5b5a0251657e8e3914f4f45ef7))
+* **Twitter:** Restore Piko settings after the drawer Settings row on 12.45.1 ([9ee46c6](https://github.com/ahmetxa/piko/commit/9ee46c651918f6f7dbd10963886c7558d4bc4444))
+
+### ✨ New Features
+* **Twitter - newx:** support 12.48.0-prod.01 ([76fcfda](https://github.com/ahmetxa/piko/commit/76fcfda83cd4fc7f919fc21d08ba9bcd4c3cef5c))
+* **Twitter - newx:** carry the XMount root-mount support onto upstream dev ([1ac0290](https://github.com/ahmetxa/piko/commit/1ac029082bb2b02b9ad638af33cfbbeb3f260e23))
+* **Twitter - Instagram:** Add recommended flags ([79f805e](https://github.com/ahmetxa/piko/commit/79f805e4c029dcc8e94920329341be35d25f1bfb))
+* **Twitter - Instagram:** Add recommended flags ([bae3106](https://github.com/ahmetxa/piko/commit/bae310628d486075ccec55bd8c8f71111b5f5264))
+* **Twitter - Instagram:** Add recommended flags ([c611886](https://github.com/ahmetxa/piko/commit/c61188663e3d9d7982f35c3a4a488bcd67a9c17a))
+* **Twitter - Instagram:** Include recommended flags in settings backups ([32f49e1](https://github.com/ahmetxa/piko/commit/32f49e117e5c57507cbd622288b604ee1f901a34))
+* **Twitter - Instagram:** Add recommended flags ([673dac8](https://github.com/ahmetxa/piko/commit/673dac8744bf59ead7aef84a6478ac4c61e1d41a))
+* **Twitter - Instagram:** Add Hide Reels comment bar patch ([cab504a](https://github.com/ahmetxa/piko/commit/cab504a3ec73712125e3f5948d57275a05d3bf3e))
+* **Twitter - Instagram:** Add Disable swipe-up quick reactions patch ([17d2639](https://github.com/ahmetxa/piko/commit/17d26393b3b745b1f28aa9a60563c344c558dfa4))
+* **Twitter - Instagram:** Add Pause Reels watch history patch ([1f86a86](https://github.com/ahmetxa/piko/commit/1f86a86714deb32a472ae3f0e52340decc2924eb))
+* **Twitter:** Add support for X 12.46.1 and migrate NewX UI patches to string-anchored gates ([95445e6](https://github.com/ahmetxa/piko/commit/95445e6ba8a86852617f2fb64c62370dbf441323))
+
+### 🔧 Improvements
+* **Twitter:** Harden and simplify NewX settings row append via NavigateToIntent ([2da4646](https://github.com/ahmetxa/piko/commit/2da4646bb868ad445d340f6961eb9bfe806b862b))
+* **Twitter:** Drop legacy title-row drawer path and gate post author actions on FocalPostState ([05ba4cb](https://github.com/ahmetxa/piko/commit/05ba4cb566ef47d7aefab253c9f9ebcc2962c564))
+
 ## [0.5.0](https://github.com/ahmetxa/XMount/compare/v0.4.0...v0.5.0) (2026-11-26)
 
 ### 🐛 Bug Fixes
