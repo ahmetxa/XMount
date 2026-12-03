@@ -28,7 +28,7 @@ class PikoBuild:
 def get_supported_versions(constants: str) -> frozenset[str]:
     """Return the X-Lite app versions supported by the checked-out Piko source."""
     versions = frozenset(
-        re.findall(r'AppTarget\(version\s*=\s*"([^"]+)"\)', constants)
+        re.findall(r'AppTarget\(\s*version\s*=\s*"([^"]+)"', constants)
     )
     if not versions:
         raise ValueError("Could not find X-Lite compatible app versions in Piko")
@@ -42,6 +42,8 @@ def pre_build_cleanup(piko_directory: Path) -> None:
         piko_directory / "patches/src/main/kotlin/app/crimera/patches/instagram",
         piko_directory / "patches/src/main/kotlin/app/crimera/patches/twitter",
         piko_directory / "patches/src/main/kotlin/app/revanced",
+        piko_directory / "patches/src/test/kotlin/app/crimera/patches/instagram",
+        piko_directory / "patches/src/test/kotlin/app/crimera/patches/twitter",
     ]:
         if path.exists():
             shutil.rmtree(path)
