@@ -1,3 +1,8 @@
+## [0.8.0](https://github.com/ahmetxa/XMount/compare/v0.7.0...v0.8.0) (2026-12-06)
+
+### ✨ New Features
+* **Twitter - newx:** support 12.49.0-prod.01 ([c9ad75c](https://github.com/ahmetxa/piko/commit/c9ad75cb2ce95ff33c521fde5bf0928369e592af))
+
 ## [0.7.0](https://github.com/ahmetxa/XMount/compare/v0.6.0...v0.7.0) (2026-12-04)
 
 ### ✨ New Features
