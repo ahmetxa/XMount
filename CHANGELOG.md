@@ -1,3 +1,7 @@
+## [0.10.1](https://github.com/ahmetxa/XMount/compare/v0.10.0...v0.10.1) (2026-12-17)
+
+* No new patches or commits.
+
 ## [0.10.0](https://github.com/ahmetxa/XMount/compare/v0.9.0...v0.10.0) (2026-12-13)
 
 ### ✨ New Features
