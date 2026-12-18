@@ -1,3 +1,62 @@
+## [0.11.0](https://github.com/ahmetxa/XMount/compare/v0.10.1...v0.11.0) (2026-12-18)
+
+### 🐛 Bug Fixes
+* **Twitter - Instagram:** Preserve custom app icon edge colors during launcher animations ([216f3ed](https://github.com/ahmetxa/piko/commit/216f3ed555fe6bdd76b09d9479b90251deb18649))
+* **Twitter - Instagram:** Hide suggested accounts between stories ([c9fc1df](https://github.com/ahmetxa/piko/commit/c9fc1dff83cea8474f097f128467aaabedf8cbdd))
+* **Twitter - Instagram:** Download carousel photos at higher resolution ([3859a7d](https://github.com/ahmetxa/piko/commit/3859a7d16202f7204f2b270923f708cb73258aaa))
+* **Twitter - Instagram:** Prevent captions from opening comments when disabled ([0d56ba5](https://github.com/ahmetxa/piko/commit/0d56ba54702390e0614b3fbb9cf018a28bfaa871))
+* **Twitter - Instagram:** Skip app icon changes when launcher aliases are missing ([2280761](https://github.com/ahmetxa/piko/commit/22807615776c8e93b4a602272e2e38b8d1ee169a))
+* **Twitter - Instagram:** Save media while the download folder is still loading ([9bda6e5](https://github.com/ahmetxa/piko/commit/9bda6e5611005d11018992c710261de0cde59a2a))
+* **Twitter - Instagram:** Save Focus Lock changes before restarting ([5fe52c6](https://github.com/ahmetxa/piko/commit/5fe52c698d537327e5928a0fd7abe513a2b8a020))
+* **Twitter:** Harden NewX timeline tabs and unlock downloads for 12.50.0-prod.01 ([d0c16c9](https://github.com/ahmetxa/piko/commit/d0c16c9e750d7644a4463a074e4942d29b33bb51))
+* **Twitter:** Hook NewX feature switch peek accessors ([e30aec5](https://github.com/ahmetxa/piko/commit/e30aec5761b628ba496cc97cfab93dc28cfc04d7))
+* **Twitter:** Prefer $default repository seed over Relevance cache check in DefaultReplySortingPatch ([1830e90](https://github.com/ahmetxa/piko/commit/1830e9023937d23d87c2f7f8ee4d7ec7dbdaeb8c))
+* **Twitter:** Support 12.49.0 in RestoreTimelinePositionPatch without native TimelineResumePosition ([e6c2260](https://github.com/ahmetxa/piko/commit/e6c2260ebad630e99d18f2aedf172aa2a46b1394))
+* **Twitter:** Harden NewX download, refresh, reply sorting, and post options patches for 12.49.0 ([5abcf40](https://github.com/ahmetxa/piko/commit/5abcf4098d4168df119856ea4f5928e242dd1c65))
+* **Twitter:** Match outlined item-event consumers in NewX profile photos gallery ([6b54be9](https://github.com/ahmetxa/piko/commit/6b54be9187d4217b35032b4d6060417133071a59))
+* **Twitter:** Harden NewX patches for 12.48 bytecode and model changes ([e5f7a1d](https://github.com/ahmetxa/piko/commit/e5f7a1db854f60cb8e844b6c95dcf292271eac64))
+* **Twitter:** Gate NewX bookmark folders drawer shortcut on Profile item ([03956f8](https://github.com/ahmetxa/piko/commit/03956f86bb61899f6cfb5eec783f68df7dc21d23))
+
+### ✨ New Features
+* **Twitter - newx:** support 12.51.0-prod.01 and 12.52.0-prod.01 ([6002ad6](https://github.com/ahmetxa/piko/commit/6002ad69cb28ce98b4c1d69f8690dc5ba331be3a))
+* **Twitter - newx:** carry XMount root-mount support onto upstream dev ([4977996](https://github.com/ahmetxa/piko/commit/4977996b3cc2ec351d9c35724b5e9e601e7cd0cf))
+* **Twitter - Instagram:** make splash screen follow active appearance settings (#2584) ([d5136e4](https://github.com/ahmetxa/piko/commit/d5136e4e14586bc7e10c644e61a21e1df8025b9a))
+* **Twitter - Instagram:** Add Saved shortcut to the navigation bar (#2524) ([ce88017](https://github.com/ahmetxa/piko/commit/ce880176faba73b1b643e3942db7d6aa8d40aa63))
+* **Twitter - Instagram:** Add Copy media comment patch (#2501) ([e0489d7](https://github.com/ahmetxa/piko/commit/e0489d7e18b9e6542e6054b68af20afe1785a04c))
+* **Twitter - Instagram:** Custom Material You seed color (#2503) ([381d7ca](https://github.com/ahmetxa/piko/commit/381d7ca82d5c15b0b43677ee4346912ccb3f6df7))
+* **Twitter:** Add Hide profile Grok button patch for NewX (#2543) ([b6977f4](https://github.com/ahmetxa/piko/commit/b6977f4bc27a1904f39c210b85d3bf4a5ce379be))
+* **Twitter:** Add Native text selection menu patch for NewX (#2505) ([664b3b9](https://github.com/ahmetxa/piko/commit/664b3b94501f8f757a2ec60a487f55b9a6a5ca19))
+* **Twitter:** Add NewX 12.47 and 12.48.1 to compatibility list ([7f48a95](https://github.com/ahmetxa/piko/commit/7f48a956cf3f3a85df2b7cad322d77c7c2f40272))
+* **Twitter:** Move sheet UI to shared crimera library and rework client-side bookmark folders ([bdb1561](https://github.com/ahmetxa/piko/commit/bdb15612f2b0885e47a6b61e317bc85e48bf7fad))
+* **Twitter:** Add Hide Videos for you patch for NewX ([f8822b3](https://github.com/ahmetxa/piko/commit/f8822b3eba19ea540f7914ccf6c24048fa40a4c1))
+* **Twitter:** Add timeline post previews and full media viewer for NewX bookmark folders ([1675337](https://github.com/ahmetxa/piko/commit/16753375f39644df3fc69d7744a9a304a4c7e56d))
+* **Twitter:** Add bookmark folder sorting, popup menus, and drawer/navbar shortcuts for NewX ([42afaa8](https://github.com/ahmetxa/piko/commit/42afaa8e0d84a7945cee206471c4e655a897bae2))
+* **Twitter:** Add client-side bookmark folders for NewX ([67408b6](https://github.com/ahmetxa/piko/commit/67408b602134fe7baa633baada302190285fde80))
+* **Twitter - Instagram:** Add recommended flags ([2fd1712](https://github.com/ahmetxa/piko/commit/2fd17123d9436f8f2cba4f0735d42f84b83d794c))
+* **Twitter - Instagram:** Add Following and Favorites as startup tabs ([71d0b57](https://github.com/ahmetxa/piko/commit/71d0b57791ff9efef12c6188397d3b3edc72cbf9))
+* **Twitter - Instagram:** Add recommended flags ([e4321e9](https://github.com/ahmetxa/piko/commit/e4321e901bc2c490e171fbfecdec5fcf528de69a))
+* **Twitter - Instagram:** Add recommended flags ([e98aa0f](https://github.com/ahmetxa/piko/commit/e98aa0f38bd285ac3bbc259dcc6fe6621c4fd26a))
+* **Twitter - Instagram:** Add Change app icon patch ([61b95e4](https://github.com/ahmetxa/piko/commit/61b95e4d67f5854db5dd93705e76afa737db3810))
+* **Twitter - Instagram:** Add recommended flags ([f724a1e](https://github.com/ahmetxa/piko/commit/f724a1e490ccbecd2243929c7c63fd881f88de1d))
+* **Twitter - Instagram:** Add recommended HDR flags and filter out flags unavailable in 456 ([b665326](https://github.com/ahmetxa/piko/commit/b6653262a19538ff3568df39e9052a13f0cc1348))
+* **Twitter - Instagram:** Add recommended flags ([adb0809](https://github.com/ahmetxa/piko/commit/adb0809482f6ec658990bae5471a878f0bbfd74a))
+* **Twitter - Instagram:** Add post details and download dates to filename templates ([3e98cba](https://github.com/ahmetxa/piko/commit/3e98cbad5fefdd7e633cf0074841b9fd65fdd8fa))
+
+### 🚀 Updated App Support
+* **Twitter - Instagram:** Add support for 458.0.0.58.163 ([3be580e](https://github.com/ahmetxa/piko/commit/3be580e8d1f0fa1dab3d5d4b25d80031f08e049a))
+
+### 🔧 Improvements
+* **Twitter:** Remove dead Glide thumbnail cache and legacy Compose settings hooks ([0e61c43](https://github.com/ahmetxa/piko/commit/0e61c43e999d36fdf2134b36e3ee030c87623183))
+* **Twitter:** Remove dead pre-12.48 NewX upsell and offline-video flag fallbacks ([073f1b9](https://github.com/ahmetxa/piko/commit/073f1b947df363059161402e19cc893a97f8541c))
+* **Twitter:** Harden NewX feature switch peek resolution ([45879da](https://github.com/ahmetxa/piko/commit/45879dad462ad5034d7bd2a1f925a93f773211ae))
+* **Twitter:** Use Patcher 2.8.0 temporary register syntax (#2482) ([4be323b](https://github.com/ahmetxa/piko/commit/4be323b43883564f63d1f8df6bd160b84f1a6464))
+
+### New Patches
+* **Twitter:** NewX: Client-side bookmark folders
+* **Twitter:** NewX: Hide profile Grok button
+* **Twitter:** NewX: Native text selection menu
+* **Twitter:** NewX: Hide Videos for you
+
 ## [0.10.1](https://github.com/ahmetxa/XMount/compare/v0.10.0...v0.10.1) (2026-12-17)
 
 * No new patches or commits.
