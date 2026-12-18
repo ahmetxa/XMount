@@ -12,7 +12,7 @@
 
 XMount is a [Morphe](https://github.com/MorpheApp) patch bundle for the new X (Twitter) Android app.
 It is built from [ahmetxa/piko `x-lite`](https://github.com/ahmetxa/piko/tree/x-lite), a fork of
-the [Piko](https://github.com/crimera/piko) `x-lite` branch by [crimera](https://github.com/crimera).
+the [Piko](https://github.com/crimera/piko) `dev` branch by [crimera](https://github.com/crimera).
 Every patch comes from Piko; XMount adds root mount support on top and publishes the result.
 
 ## Differences from Piko

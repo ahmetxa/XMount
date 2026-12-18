@@ -64,6 +64,7 @@ get_bump_level() {
         local commit_body
         commit_hash=$(echo "$line" | cut -d'|' -f1)
         commit_msg=$(echo "$line" | cut -d'|' -f3-)
+        commit_msg="${commit_msg#$'\xef\xbb\xbf'}"
 
         if [[ "$commit_msg" =~ ^(ci|agent|chore|doc|Merge|Revert) ]]; then
             continue
@@ -123,6 +124,7 @@ while IFS= read -r line; do
     commit_hash=$(echo "$line" | cut -d'|' -f1)
     commit_hash_full=$(echo "$line" | cut -d'|' -f2)
     commit_msg=$(echo "$line" | cut -d'|' -f3-)
+    commit_msg="${commit_msg#$'\xef\xbb\xbf'}"
 
     # Skip excluded types and merge commits
     if [[ "$commit_msg" =~ ^(ci|agent|chore|doc|Merge|Revert) ]]; then
