@@ -1,3 +1,36 @@
+## [0.12.0](https://github.com/ahmetxa/XMount/compare/v0.11.0...v0.12.0) (2026-12-25)
+
+### 🐛 Bug Fixes
+* **Twitter - newx:** align AppTarget minSdk with 32 for supported X builds ([c217f0a](https://github.com/ahmetxa/piko/commit/c217f0a77de5e2c9ab4c32edee50e39f9a377aad))
+* **Twitter - NewX:** don't force inline translate button when auto-translate skips a post ([fe079a6](https://github.com/ahmetxa/piko/commit/fe079a69a28db10bf93556878f59c7fc31326e79))
+* **Twitter - NewX:** harden resolvers and add 12.54.2-prod.01 compatibility ([cac83fc](https://github.com/ahmetxa/piko/commit/cac83fc69d5d56550d335196716552fc1cbe737c))
+* **Twitter - Instagram:** Skip tutorial samples when saving Instants ([8a03901](https://github.com/ahmetxa/piko/commit/8a03901bc5f2c432f1e8a7fdd7e37d7c64a20c8c))
+* **Twitter - Instagram:** Keep using a cached video after Instagram signs its link again (#2628) ([c3e6ebe](https://github.com/ahmetxa/piko/commit/c3e6ebe45c1a91be13ca732978db610e5444b555))
+* **Twitter - Instagram:** Scroll smoothly to the oldest chat message ([7df0d58](https://github.com/ahmetxa/piko/commit/7df0d589b668944babd406e02c16c42d55951f1a))
+* **Twitter - Instagram:** Show the splash screen immediately when opening from the app icon (#2624) ([b053c5e](https://github.com/ahmetxa/piko/commit/b053c5ebaf74fb224efea4c140989f008ad4788f))
+* **Twitter - Instagram:** Keep Reels above the tab bar with a custom startup tab (#2622) ([66deb62](https://github.com/ahmetxa/piko/commit/66deb6231a88b4ad6dd2b4c603437fe94b0e39c9))
+* **Twitter - NewX:** use shared parameterRegister helper ([a755035](https://github.com/ahmetxa/piko/commit/a7550358dffdc6c629eaf595e2bdd4c7dd0a87fb))
+* **Twitter - Instagram:** Respect the default viewer for saved Instants (#2618) ([ba4a328](https://github.com/ahmetxa/piko/commit/ba4a328672f378dd41391bcfa1ba28d82b8b7718))
+* **Twitter - Instagram:** make buttons follow active Material You colors (#2603) ([5c5c6c2](https://github.com/ahmetxa/piko/commit/5c5c6c29553476880676f5d09cf8b425db5975da))
+
+### ✨ New Features
+* **Twitter - newx:** carry XMount root-mount support onto upstream dev ([59373f9](https://github.com/ahmetxa/piko/commit/59373f965a1e2f4111ed34ea1caffe7e2f601413))
+* **Twitter - Instagram:** Add options to copy usernames and full names from Stories ([2ac2e99](https://github.com/ahmetxa/piko/commit/2ac2e9936773377792d9fdea13c663b3273d1db7))
+* **Twitter - Instagram:** Add recommended flags ([d945e51](https://github.com/ahmetxa/piko/commit/d945e5179f476d2743c987641c029ba9118634e4))
+* **Twitter - Instagram:** Add a Saved button to the Inbox action bar ([cc15e1d](https://github.com/ahmetxa/piko/commit/cc15e1daa0c80b369d65b3ca65a09f80da3fc1c3))
+* **Twitter - Instagram:** Add a Saved button to the Home action bar (#2611) ([9dc8fa1](https://github.com/ahmetxa/piko/commit/9dc8fa1141c42c2179551d4e16cd6958e7a8d804))
+* **Twitter - Instagram:** Add Open Reels on Following patch ([2755d97](https://github.com/ahmetxa/piko/commit/2755d9747546c9fc244b5ed5d9c99e3abc580585))
+* **Twitter - Instagram:** Add Hide follow button patch ([b959094](https://github.com/ahmetxa/piko/commit/b95909422f1eb6d3d45b3e18483ce521efc6f170))
+* **Twitter - Instagram:** Add Disable feed auto-refresh patch ([8a21c3c](https://github.com/ahmetxa/piko/commit/8a21c3c6eea7a5e0c8f7eac30151379b9c5870bd))
+* **Twitter - Instagram:** Integrate DM and story receipts after interactions into anonymous viewing patches ([6b58f26](https://github.com/ahmetxa/piko/commit/6b58f26f989d6f3e03fc959636662bec885a2697))
+* **Twitter:** Redirect NewX gallery viewer Save button downloads ([fee93e9](https://github.com/ahmetxa/piko/commit/fee93e96cc17a1a93bcbd083e3102ca72108b1ab))
+* **Twitter:** Add NewX support for X 12.53.0 (#2600) ([fe53540](https://github.com/ahmetxa/piko/commit/fe53540ee56a5f76c28baad412491d67de555042))
+* **Twitter - NewX:** automatically translate posts and quotes ([99bd046](https://github.com/ahmetxa/piko/commit/99bd046330feb256a9d9677c54a818cd9887b950))
+
+### 🔧 Improvements
+* **Twitter:** Clean up NewX patch code and remove non-safety tests/linters ([f93e416](https://github.com/ahmetxa/piko/commit/f93e416d5c41d28c8e43e154747d2b933ca9b21f))
+* **Twitter:** Recycle NewX bookmark folder list views and index post folders ([ccd67d8](https://github.com/ahmetxa/piko/commit/ccd67d86d42386f27e573acedd7b256e342027c8))
+
 ## [0.11.0](https://github.com/ahmetxa/XMount/compare/v0.10.1...v0.11.0) (2026-12-18)
 
 ### 🐛 Bug Fixes
