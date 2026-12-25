@@ -79,6 +79,30 @@ def pre_build_cleanup(piko_directory: Path) -> None:
                 if matched.is_dir():
                     shutil.rmtree(matched)
 
+    build_script_path = piko_directory / "patches/build.gradle.kts"
+    if build_script_path.is_file():
+        build_script = build_script_path.read_text(encoding="utf-8")
+        cleaned = re.sub(
+            r'^\s*dependsOn\(":extensions:instagram:generateRecommendedFlags"\)\r?\n',
+            "",
+            build_script,
+            flags=re.MULTILINE,
+        )
+        cleaned = re.sub(
+            r'^\s*from\(rootProject\.file\("docs/mappings/recommended_flags"\)\)\s*\{[^}]*\}\r?\n',
+            "",
+            cleaned,
+            flags=re.MULTILINE,
+        )
+        cleaned = re.sub(
+            r'^\s*from\(rootProject\.file\("extensions/instagram/[^"]*"\)\)\s*\{[^}]*\}\r?\n',
+            "",
+            cleaned,
+            flags=re.MULTILINE,
+        )
+        if cleaned != build_script:
+            build_script_path.write_text(cleaned, encoding="utf-8")
+
 
 def set_project_version(piko_directory: Path, version: str) -> None:
     """Set the version only in the temporary Piko checkout used for a build."""
