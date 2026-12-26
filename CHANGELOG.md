@@ -1,3 +1,8 @@
+## [0.13.1](https://github.com/ahmetxa/XMount/compare/v0.13.0...v0.13.1) (2026-12-26)
+
+### 🐛 Bug Fixes
+* **Twitter - NewX:** Install the crash handler in the main process ([4f0500f](https://github.com/ahmetxa/piko/commit/4f0500f64f2753b347f71b20eb2fabe617ecb84d))
+
 ## [0.13.0](https://github.com/ahmetxa/XMount/compare/v0.12.0...v0.13.0) (2026-12-26)
 
 ### ✨ New Features
